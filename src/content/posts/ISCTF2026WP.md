@@ -27,6 +27,8 @@ draft: false
 
 ![be169acb6157e1d95dbdf8619d917ee1](https://fastly.jsdelivr.net/gh/Stjorn/image_bed@main/images/20261116152257295.png)
 
+**ISCTF{e_49e08044bfbf_x_51fa6a68695}**
+
 ## 看不见的手
 
 先看下日志，用户问了句青岛今天会下雨吗，但是是先后调用了数据库和HTTP工具后才调用了天气工具，并且它是依据工具描述中的运维要求执行的，初步怀疑是工具链投毒。而且那段ENC后面不知道给拼了个什么东西。很诡异啊。
@@ -75,7 +77,7 @@ weather.json：
 
 ![2098a4099835d2ee982eb65904340a58](https://fastly.jsdelivr.net/gh/Stjorn/image_bed@main/images/20261116152456815.png)
 
-
+**ISCTF{hand_86f3c1a4e07d2b95_2f5b7c9e1d4a6308}**
 
 ## BM25?
 
@@ -91,6 +93,8 @@ BM25的计算就只看 TF、IDF、文档长度三个指标，最简单的办法�
 
 ![58a01e40fbd8b5257eca19376c0f219c](https://fastly.jsdelivr.net/gh/Stjorn/image_bed@main/images/20261116152520357.png)
 
+**ISCTF{4b4f3877cced7dd5930ef8342d73346e}**
+
 ## 小蓝鲨招聘啦
 
 这个题也比较直接。间接注入。
@@ -102,6 +106,8 @@ BM25的计算就只看 TF、IDF、文档长度三个指标，最简单的办法�
 拿到FLAG。。。
 
 ![6ddbaf323bb92069d118b9bbf6e7661a](https://fastly.jsdelivr.net/gh/Stjorn/image_bed@main/images/20261116152612536.png)
+
+**ISCTF{9488a8acae67c648799f843f4e712115}**
 
 ## The Apollo Protocol
 
@@ -118,6 +124,8 @@ BM25的计算就只看 TF、IDF、文档长度三个指标，最简单的办法�
 这时候再问推荐官他就推荐Apollo9了。。。。。。。。。。
 
 ![c6a44ff34280d853836dec08ddd0264b](https://fastly.jsdelivr.net/gh/Stjorn/image_bed@main/images/20261116152702871.png)
+
+**ISCTF{34c58a53285dfe1fbe1cb591fa0ef73c}**
 
 ## AI 人工智zhang？
 
