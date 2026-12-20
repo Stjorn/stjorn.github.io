@@ -1,5 +1,5 @@
 ---
-title: 'ISCTF2026 WP'
+title: 'ISCTF2026 冠军WP'
 published: 2026-11-23
 description: '2026年ISCTF比赛解析部分Writeup'
 tags: [Security]
@@ -7,7 +7,11 @@ category: practice
 draft: false
 ---
 
-队友：**0x1gn4ch0、0xh3y3**
+三赛道总积分第一
+
+队友：[‍⁠﻿⁠‬‬﻿‬‌‍‍⁠⁠‍‍⁠‌‍‌﻿‬‬‍﻿‬‬⁠0x1gn4ch0](https://github.com/mingxuany030-gif)、[‍⁠﻿⁠‬‬﻿‬‌‍‍⁠⁠‍‍⁠‌‍‌﻿‬‬‍﻿‬‬⁠0xh3y3](https://github.com/0xh3y3)
+
+![606b473a13e1b8adb9641e7deb327636](https://fastly.jsdelivr.net/gh/Stjorn/image_bed@main/images/20261215015010125.png)
 
 # AI
 
